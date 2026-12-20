@@ -1,0 +1,32 @@
+# Kullanici ekran goruntuleri ve gizli kasa
+Ekran Görüntüleri/
+.multisnap_vault/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build / paketleme
+build/
+dist/
+*.spec
+*.exe
+
+# Loglar, yerel ayarlar ve gecici dosyalar
+config.json
+*.log
+@AutomationLog.txt
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Claude Code yerel ayarlari
+.claude/settings.local.json

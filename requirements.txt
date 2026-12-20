@@ -1,0 +1,3 @@
+mss>=10.0.0
+Pillow>=10.0.0
+uiautomation>=2.0.29,<3
